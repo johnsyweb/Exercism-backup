@@ -1,0 +1,19 @@
+#/usr/bin/env bc
+scale=10
+a = read()
+b = read()
+r_squared = a^2 + b^2
+r = 0
+if (r_squared > 0) { # workaround output : bc: out of memory
+  r = sqrt(r_squared)
+}
+if (r <= 1) {
+  10
+} else if (r <= 5) {
+  5
+} else if (r <= 10) {
+  1
+} else {
+  0
+}
+
