@@ -1,0 +1,14 @@
+#!/usr/bin/env bc
+scale=10
+a = read()
+b = read()
+r = sqrt(a*a + b*b)
+score = 0
+if (r <= 1) {
+  score = 10
+} else if (r <= 5) {
+  score = 5
+} else if (r <= 10) {
+  score = 1 
+}
+print score, "\n"
